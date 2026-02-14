@@ -1,0 +1,3 @@
+create user schema -define structure 
+         using schema -create model
+         using model do crud operation
